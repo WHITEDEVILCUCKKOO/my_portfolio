@@ -24,6 +24,9 @@ function admin_logs_ensure(PDO $pdo): void
 function admin_logs_events(): array
 {
     return [
+        'account_failed' => ['Account update failed', 'bad'],
+        'email_otp_sent' => ['Email OTP sent', 'info'],
+        'email_changed' => ['Email changed', 'ok'],
         'login_ok'   => ['Login', 'ok'],
         'login_fail' => ['Failed login', 'bad'],
         'passwd'     => ['Password changed', 'warn'],
