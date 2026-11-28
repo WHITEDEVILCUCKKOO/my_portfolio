@@ -55,5 +55,5 @@ function admin_resolve_page($t): string
 /** Sub-heading shown under the page title. */
 function admin_subtitle(string $t, int $count, int $msgCount): string
 {
-  return ['projects' => "$count projects", 'skills' => "$count skills", 'services' => "$count services", 'experience' => "$count entries", 'settings' => 'Site details, contact info and text', 'messages' => "$msgCount messages from the contact form", 'password' => 'Update your login email or password', 'security' => 'View and unblock restricted IP addresses', 'logs' => 'Terminal login & activity log', 'dashboard' => 'Overview of your portfolio'][$t] ?? '';
+  return ['projects' => "$count projects", 'skills' => "$count skills", 'services' => "$count services", 'experience' => "$count entries", 'settings' => 'Site details, contact info and text', 'messages' => "$msgCount messages from the contact form", 'password' => 'Manage your username, email and password', 'security' => 'View and unblock restricted IP addresses', 'logs' => 'Terminal login & activity log', 'dashboard' => 'Overview of your portfolio'][$t] ?? '';
 }
